@@ -1,0 +1,7 @@
+#!name=国内三个服务 IP 直连
+#!desc=美团相关及腾讯云的三个国内服务器地址。
+
+[Rule]
+IP-CIDR6,2405:1480:1000:3::1e/128,DIRECT,no-resolve
+IP-CIDR,121.37.4.167/32,DIRECT,no-resolve
+IP-CIDR,114.132.191.105/32,DIRECT,no-resolve
